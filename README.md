@@ -1,4 +1,4 @@
-# 亦菲影像馆 / Crystal Liu Archive
+# Crystal 影像馆 / Crystal Liu Archive
 
 刘亦菲公开照片的可追溯档案。网站地址以 GitHub Pages 实际部署结果为准；默认项目地址为 https://tengfei2002.github.io/Crystal-Liu/ 。
 
