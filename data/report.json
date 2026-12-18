@@ -1,14 +1,16 @@
 {
-  "updatedAt": "2026-11-18",
-  "photos": 952,
-  "albums": 230,
-  "originalBytes": 4466205312,
-  "sourcePages": 252,
-  "failedImages": 1,
-  "excludedNonPortraitImages": 112,
-  "reviewedDuplicateMerges": 60,
-  "hostedOriginals": 952,
-  "watermarkReviewed": 6,
+  "updatedAt": "2026-12-18",
+  "photos": 991,
+  "albums": 239,
+  "originalBytes": 4693860148,
+  "sourcePages": 286,
+  "failedImages": 9,
+  "unresolvedImageFailures": 5,
+  "qualityRejectedImages": 35,
+  "excludedNonPortraitImages": 126,
+  "reviewedDuplicateMerges": 63,
+  "hostedOriginals": 991,
+  "watermarkReviewed": 7,
   "complete": false,
   "deduplication": "SHA-256文件内容精确去重，并经人工对照合并部分同一底图的压缩/署名版本；其余相似版本仍需持续复核。",
   "scope": "官方账号、经纪公司、品牌、杂志、剧方及专业媒体公开照片；不含饭拍、视频截图或生成图。",
@@ -20,7 +22,7 @@
     },
     {
       "year": 2003,
-      "photos": 1,
+      "photos": 4,
       "status": "partial"
     },
     {
@@ -135,12 +137,14 @@
     },
     {
       "year": 2026,
-      "photos": 270,
+      "photos": 306,
       "status": "partial"
     }
   ],
   "gaps": [
     "各年份均为部分收录，仍需从原始发布渠道持续补齐",
+    "本人微博及红星坞公开索引仅显示部分历史发帖，仍需核验旧帖及品牌、杂志、剧方和主办方原始物料",
+    "早年媒体发布页的部分原图分辨率过低，已记录在质量排除清单，仍待更高清可靠版本",
     "Instagram仅核验到少量公开原帖，预览版本不等于完整轮播或最高分辨率原图",
     "毕业报道资料肖像不等于毕业典礼照，正式毕业照仍待可靠来源核实",
     "未逐张人工检查的照片，水印状态保持待核验",
@@ -148,11 +152,11 @@
     "不同文件格式、压缩和裁剪版本仍需继续进行人工相似图复核"
   ],
   "faceReview": {
-    "reviewedCandidates": 1035,
-    "removedThisReview": 83,
-    "approved": 952,
+    "reviewedCandidates": 56,
+    "removedThisReview": 14,
+    "approved": 991,
     "pending": 0,
-    "reviewedAt": "2026-11-18",
+    "reviewedAt": "2026-12-18",
     "criteria": "核对来源与画面，须包含可辨认的本人面部；正常侧脸和清晰全身照可收录；不收纯背影、遮脸、纯物件、其他人物单人照、动画、明显模糊图或无法辨认面部的远景。新候选必须逐张目视审核，不能凭文章标题批准整组。"
   },
   "coverPhotoId": "a8facf8d5e107a6cef5d"

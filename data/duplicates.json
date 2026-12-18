@@ -815,5 +815,44 @@
     "alternateUrls": [
       "https://n.sinaimg.cn/sinakd20119/785/w2048h2737/20260327/11b1-9fdf1f3c8dfe317e0599efd5d3bbb143.jpg"
     ]
+  },
+  {
+    "keep": "e87bd56fe0f3700552b7",
+    "remove": "1dd8d7dd592083099ddb",
+    "reviewedAt": "2026-12-18",
+    "reason": "逐张对照确认同一2003年iLook杂志底图；保留新浪图集较高分辨率版本，另一个公开报道出处合并记录。",
+    "sourceUrl": "https://k.sina.com.cn/article_3725773862_de12cc26040019kiq.html",
+    "sourceUrls": [
+      "https://k.sina.com.cn/article_3725773862_de12cc26040019kiq.html"
+    ],
+    "alternateUrls": [
+      "https://k.sinaimg.cn/n/sinakd20230217ac/781/w2048h2733/20230217/c707-f8ab2f87cb4af1250006ef14a57d35c5.jpg/w700d1q75cms.jpg?by=cms_fixed_width"
+    ]
+  },
+  {
+    "keep": "ba6fcf45daf1bb5c7ee4",
+    "remove": "501bf9e78e0012516b50",
+    "reviewedAt": "2026-12-18",
+    "reason": "逐张对照确认同一2003年iLook杂志底图；保留新浪图集较高分辨率版本，另一个公开报道出处合并记录。",
+    "sourceUrl": "https://k.sina.com.cn/article_3725773862_de12cc26040019kiq.html",
+    "sourceUrls": [
+      "https://k.sina.com.cn/article_3725773862_de12cc26040019kiq.html"
+    ],
+    "alternateUrls": [
+      "https://k.sinaimg.cn/n/sinakd20230217ac/764/w902h662/20230217/3c76-5d723e40cc483832f8103bc7796866f0.jpg/w700d1q75cms.jpg?by=cms_fixed_width"
+    ]
+  },
+  {
+    "keep": "932b572f26724132a2a0",
+    "remove": "1dbd4cea0840fa32d0d6",
+    "reviewedAt": "2026-12-18",
+    "reason": "逐张对照确认同一2003年iLook杂志底图；保留新浪图集较高分辨率版本，另一个公开报道出处合并记录。",
+    "sourceUrl": "https://k.sina.com.cn/article_3725773862_de12cc26040019kiq.html",
+    "sourceUrls": [
+      "https://k.sina.com.cn/article_3725773862_de12cc26040019kiq.html"
+    ],
+    "alternateUrls": [
+      "https://k.sinaimg.cn/n/sinakd20230217ac/291/w2048h1443/20230217/c322-d36b6f3bcbc8d374aea6076b22c33475.jpg/w700d1q75cms.jpg?by=cms_fixed_width"
+    ]
   }
 ]

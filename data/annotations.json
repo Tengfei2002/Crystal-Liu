@@ -38,5 +38,10 @@
     "watermark": "none",
     "watermarkNote": "人工检查完整照片和底部边角，未见叠加署名或水印；保留画面内原生品牌标识",
     "watermarkReviewedAt": "2026-11-18"
+  },
+  "bcc701429449b2a78a68": {
+    "watermark": "present",
+    "watermarkNote": "目视复核照片右下角可见微博署名水印；原样保留。",
+    "watermarkReviewedAt": "2026-12-18"
   }
 }

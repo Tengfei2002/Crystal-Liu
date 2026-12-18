@@ -717,5 +717,117 @@
     "reason": "目视复核：面部主要部分被衣领、衣物或头发遮挡，移出展示",
     "sourceUrl": "https://www.sina.cn/news/detail/5324233315979214.html",
     "reviewedAt": "2026-11-18"
+  },
+  {
+    "id": "e6dfb6a01c61d3ec23f2",
+    "sha256": "e6dfb6a01c61d3ec23f22658e54c29bd209d5bed90a9db155e1f2739315b4f2f",
+    "sourceUrl": "https://www.sina.cn/news/detail/5375018366404414.html",
+    "imageUrl": "http://wx2.sinaimg.cn/middle/8fbc7507gy1ijx5f0d8mqj21td1cvkjl.jpg",
+    "reason": "目视复核：墨镜与发丝遮挡且低头，面部特征不足以辨认",
+    "reviewedAt": "2026-12-18"
+  },
+  {
+    "id": "422036493a1f142cb7e9",
+    "sha256": "422036493a1f142cb7e93c180c2266650919ee44a7bd7c4f046d8613fecd0c32",
+    "sourceUrl": "https://www.sina.cn/news/detail/5375018366404414.html",
+    "imageUrl": "http://wx1.sinaimg.cn/middle/8fbc7507gy1ijx5f5mjo2j22g01tte82.jpg",
+    "reason": "目视复核：手掌、墨镜及头发遮挡面部特征，无法可靠辨认",
+    "reviewedAt": "2026-12-18"
+  },
+  {
+    "id": "e8830244b63ac25c5dfe",
+    "sha256": "e8830244b63ac25c5dfea36be6cee8fb6dbec8ced83b08f5b8fdea0a8078399f",
+    "sourceUrl": "https://www.sina.cn/news/detail/5375018366404414.html",
+    "imageUrl": "http://wx2.sinaimg.cn/middle/8fbc7507gy1ijx5fesvlsj23822f2hdv.jpg",
+    "reason": "目视复核：俯拍远景，低头并戴墨镜，面部特征不足",
+    "reviewedAt": "2026-12-18"
+  },
+  {
+    "id": "f15f9b4f46b1541b4912",
+    "sha256": "f15f9b4f46b1541b4912db7e87fbad08371f0a81167ce7d706028da71b23e538",
+    "sourceUrl": "https://www.sina.cn/news/detail/5373135937342798.html",
+    "imageUrl": "http://wx4.sinaimg.cn/middle/003yHo7Nly1ijr58kosohj63gb2cbu1102.jpg",
+    "reason": "目视复核：为唐嫣绘制的生日贺图，无刘亦菲本人照片",
+    "reviewedAt": "2026-12-18"
+  },
+  {
+    "id": "4c5d9ed32b3fc032881a",
+    "sha256": "4c5d9ed32b3fc032881a0648f6a6009f4bfe25f46b713751455c81af7c573e60",
+    "sourceUrl": "https://www.sina.cn/news/detail/5186619004162354.html",
+    "imageUrl": "https://wx1.sinaimg.cn/middle/001iFmCjly1i3840a808wj60xi18o4a702.jpg",
+    "reason": "目视复核：影视截帧拼图，非可核验原始剧照",
+    "reviewedAt": "2026-12-18"
+  },
+  {
+    "id": "2cdc55c0f6d723ea74ac",
+    "sha256": "2cdc55c0f6d723ea74acf80d4c6a3b559526298f73e9ed2f286e7fa5938e4bbd",
+    "sourceUrl": "https://www.sina.cn/news/detail/5186619004162354.html",
+    "imageUrl": "https://wx2.sinaimg.cn/middle/001iFmCjly1i3842cp6swj60xi18ok1502.jpg",
+    "reason": "目视复核：影视截帧拼图，非可核验原始剧照",
+    "reviewedAt": "2026-12-18"
+  },
+  {
+    "id": "7d315ff46cac07920593",
+    "sha256": "7d315ff46cac0792059355991a32248991be11aa85d922fde26ef76aa7d8412a",
+    "sourceUrl": "https://www.sina.cn/news/detail/5186619004162354.html",
+    "imageUrl": "https://wx3.sinaimg.cn/middle/001iFmCjly1i3840b2qesj60xi18o13102.jpg",
+    "reason": "目视复核：影视截帧拼图，非可核验原始剧照",
+    "reviewedAt": "2026-12-18"
+  },
+  {
+    "id": "6e58293a3af814d0b721",
+    "sha256": "6e58293a3af814d0b7217c7048c426138297af2ae881ac7f761b01a0199e9c5f",
+    "sourceUrl": "https://www.sina.cn/news/detail/5186619004162354.html",
+    "imageUrl": "https://wx3.sinaimg.cn/middle/001iFmCjly1i3840bihicj60xi18o13802.jpg",
+    "reason": "目视复核：旧影像来源无法核实为正式剧照而非视频截帧，清晰度不足",
+    "reviewedAt": "2026-12-18"
+  },
+  {
+    "id": "c66ce5e35004a52a3824",
+    "sha256": "c66ce5e35004a52a3824b96682ab64ca670e27edd822ba7a9a67522cd4365570",
+    "sourceUrl": "https://www.sina.cn/news/detail/5186619004162354.html",
+    "imageUrl": "https://wx2.sinaimg.cn/middle/001iFmCjly1i3840crcffj60xi18on7c02.jpg",
+    "reason": "目视复核：旧影像来源无法核实为正式剧照而非视频截帧，清晰度不足",
+    "reviewedAt": "2026-12-18"
+  },
+  {
+    "id": "b41e9f1661ca00e19ba5",
+    "sha256": "b41e9f1661ca00e19ba55b5851644f4437530e40f9f5cbb421650d297ffa9e09",
+    "sourceUrl": "https://www.sina.cn/news/detail/5186619004162354.html",
+    "imageUrl": "https://wx1.sinaimg.cn/middle/001iFmCjly1i38409qkkyj60xi18otnc02.jpg",
+    "reason": "目视复核：影视截帧拼图，非可核验原始剧照",
+    "reviewedAt": "2026-12-18"
+  },
+  {
+    "id": "e2c3f00f571c38f35b5b",
+    "sha256": "e2c3f00f571c38f35b5b6f270937b99801b22f451aeec20d681a5408ed183491",
+    "sourceUrl": "https://www.sina.cn/news/detail/5186619004162354.html",
+    "imageUrl": "https://wx2.sinaimg.cn/middle/001iFmCjly1i3840aq0snj60xi18odtd02.jpg",
+    "reason": "目视复核：影视截帧拼图，非可核验原始剧照",
+    "reviewedAt": "2026-12-18"
+  },
+  {
+    "id": "530644bc902185557dce",
+    "sha256": "530644bc902185557dce5d72e75b0d91460d65cc45fe284831e7e094b91d661c",
+    "sourceUrl": "https://www.sina.cn/news/detail/5186619004162354.html",
+    "imageUrl": "https://wx3.sinaimg.cn/middle/001iFmCjly1i3840ccpwcj60xi18oqf602.jpg",
+    "reason": "目视复核：影视截帧拼图，非可核验原始剧照",
+    "reviewedAt": "2026-12-18"
+  },
+  {
+    "id": "ba598c55efa4d540ae61",
+    "sha256": "ba598c55efa4d540ae61f35b5deaf77eb606328ed07161475aedfa33675134fb",
+    "sourceUrl": "https://slide.ent.sina.com.cn/star/slide_4_704_381979.html",
+    "imageUrl": "https://n.sinaimg.cn/ent/4_img/upload/d0788465/723/w2048h2675/20230217/a0e5-2a86c52c19b06be92e1a88b54bc9f6ca.jpg",
+    "reason": "目视复核：杂志拼版中本人面部细小，清晰的同组单张照片另行收录。",
+    "reviewedAt": "2026-12-18"
+  },
+  {
+    "id": "7fca057e9c0566f37cff",
+    "sha256": "7fca057e9c0566f37cff3d8884255f9c9c72111c70c6eabd8223fbbfdbb889a5",
+    "sourceUrl": "https://k.sina.com.cn/article_3725773862_de12cc26040019kiq.html",
+    "imageUrl": "https://k.sinaimg.cn/n/sinakd20230217ac/723/w2048h2675/20230217/604e-a27c01dafe39d9301e09274d36a53bf3.jpg/w700d1q75cms.jpg?by=cms_fixed_width",
+    "reason": "目视复核：杂志拼版中本人面部细小；不收低清拼版，清晰的同组单张照片另行收录。",
+    "reviewedAt": "2026-12-18"
   }
 ]

@@ -3,5 +3,53 @@
     "sourceUrl": "https://ent.sina.com.cn/m/c/2015-06-18/doc-ifxefurs2589817.shtml",
     "imageUrl": "https://p.v.iask.com/593/82/138600420_1.jpg",
     "error": "fetch failed"
+  },
+  {
+    "sourceUrl": "https://www.instagram.com/p/Bm82K7agiAu/",
+    "imageUrl": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/642509972_18321381253301842_3137873937173891170_n.jpg?stp=c90.0.270.270a_dst-jpg_e35_s640x640_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=0acs9HNI2SYQ7kNvwFRw0Vq&_nc_oc=AdpoHNDlwiz3xiaKippRR-ModnXQtzbFydJogFIJDs-j1Y6hK6t56YbycZBFrZyMros&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=ZOQ4vWD2Ut6D2l1c48tdgQ&_nc_ss=7ca8c&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQS4unkd0sDsIbAad3vveQLpGS7ROA_z-6zQlmxNU86Lkw&oe=6B025ADF",
+    "error": "HTTP 403"
+  },
+  {
+    "sourceUrl": "https://ent.sina.com.cn/2004-05-12/1407387951.html",
+    "imageUrl": "https://image2.sina.com.cn/ent/2004-05-12/1084342559_X5aylQ.jpg",
+    "error": "image dimensions or file size outside archive limits"
+  },
+  {
+    "sourceUrl": "https://ent.sina.com.cn/2004-05-12/1407387951.html",
+    "imageUrl": "https://image2.sina.com.cn/ent/2004-05-12/1084342559_Y5aylQ.jpg",
+    "error": "image dimensions or file size outside archive limits"
+  },
+  {
+    "sourceUrl": "https://ent.sina.com.cn/2004-05-12/1407387951.html",
+    "imageUrl": "https://image2.sina.com.cn/ent/2004-05-12/1084342559_Z5aylQ.jpg",
+    "error": "image dimensions or file size outside archive limits"
+  },
+  {
+    "sourceUrl": "https://k.sina.com.cn/article_3725773862_de12cc26040019kiq.html",
+    "imageUrl": "https://k.sinaimg.cn/n/sinakd20230217ac/764/w902h662/20230217/3c76-5d723e40cc483832f8103bc7796866f0.jpg",
+    "error": "HTTP 400",
+    "previewUrl": "https://k.sinaimg.cn/n/sinakd20230217ac/764/w902h662/20230217/3c76-5d723e40cc483832f8103bc7796866f0.jpg/w700d1q75cms.jpg?by=cms_fixed_width",
+    "notes": "无参数直链不可用；原文带宽度参数的预览可访问，已对照其他来源保留较高质量版。"
+  },
+  {
+    "sourceUrl": "https://k.sina.com.cn/article_3725773862_de12cc26040019kiq.html",
+    "imageUrl": "https://k.sinaimg.cn/n/sinakd20230217ac/723/w2048h2675/20230217/604e-a27c01dafe39d9301e09274d36a53bf3.jpg",
+    "error": "HTTP 400",
+    "previewUrl": "https://k.sinaimg.cn/n/sinakd20230217ac/723/w2048h2675/20230217/604e-a27c01dafe39d9301e09274d36a53bf3.jpg/w700d1q75cms.jpg?by=cms_fixed_width",
+    "notes": "无参数直链不可用；原文带宽度参数的预览可访问，已对照其他来源保留较高质量版。"
+  },
+  {
+    "sourceUrl": "https://k.sina.com.cn/article_3725773862_de12cc26040019kiq.html",
+    "imageUrl": "https://k.sinaimg.cn/n/sinakd20230217ac/781/w2048h2733/20230217/c707-f8ab2f87cb4af1250006ef14a57d35c5.jpg",
+    "error": "HTTP 400",
+    "previewUrl": "https://k.sinaimg.cn/n/sinakd20230217ac/781/w2048h2733/20230217/c707-f8ab2f87cb4af1250006ef14a57d35c5.jpg/w700d1q75cms.jpg?by=cms_fixed_width",
+    "notes": "无参数直链不可用；原文带宽度参数的预览可访问，已对照其他来源保留较高质量版。"
+  },
+  {
+    "sourceUrl": "https://k.sina.com.cn/article_3725773862_de12cc26040019kiq.html",
+    "imageUrl": "https://k.sinaimg.cn/n/sinakd20230217ac/291/w2048h1443/20230217/c322-d36b6f3bcbc8d374aea6076b22c33475.jpg",
+    "error": "HTTP 400",
+    "previewUrl": "https://k.sinaimg.cn/n/sinakd20230217ac/291/w2048h1443/20230217/c322-d36b6f3bcbc8d374aea6076b22c33475.jpg/w700d1q75cms.jpg?by=cms_fixed_width",
+    "notes": "无参数直链不可用；原文带宽度参数的预览可访问，已对照其他来源保留较高质量版。"
   }
 ]

@@ -73,19 +73,23 @@ const historical = await readJSON('data/historical-sources.json', []);
 for (const file of (await fs.readdir('data')).filter(p=>/^additions-[\w-]+\.json$/.test(p)))historical.push(...await readJSON('data/'+file,[]));
 for (const s of historical) {
   const previous=byUrl.get(s.url);
-  byUrl.set(s.url,{...previous,...s,imageUrls:[...new Set([...(previous?.imageUrls||[]),...(s.imageUrls||[])])],verifiedAt:dateNow});
+  byUrl.set(s.url,{...previous,...s,imageUrls:[...new Set([...(previous?.imageUrls||[]),...(s.imageUrls||[])])],verifiedAt:s.verifiedAt||previous?.verifiedAt||dateNow});
 }
 const sources = [...byUrl.values()];
 await fs.writeFile('data/sources.json',JSON.stringify(sources,null,2));
 let photos = [...new Map([...(await readJSON('data/pending-face-review.json', [])), ...(await readJSON('data/photos.json', []))].map(p=>[p.id,p])).values()];
-const excludedIds=new Set((await readJSON('data/exclusions.json',[])).map(x=>x.id));
+const exclusions=await readJSON('data/exclusions.json',[]);
+const excludedIds=new Set(exclusions.map(x=>x.id));
+const excludedUrls=new Set(exclusions.map(x=>x.imageUrl).filter(Boolean));
 const knownUrls = new Set(photos.flatMap(p=>[p.originalUrl,...(p.alternateUrls||[])]));
 const knownHashes = new Map(photos.map(p=>[p.sha256,p]));
 const recentCache=new Map((await readJSON('.cache/recent-probes.json',[])).map(p=>[p.url,p.local]));
-const all = sources.flatMap((s,si) => s.imageUrls.map((url,n)=>({s,url,n,si}))).filter(x=>!knownUrls.has(x.url));
-const failures = [];
-const rejected = [];
-let count=0;
+const limitedSources=new Set(process.argv.filter(a=>a.startsWith('--source-url=')).map(a=>a.slice('--source-url='.length)));
+const selectedSources=limitedSources.size?sources.filter(s=>limitedSources.has(s.url)):sources;
+const all = selectedSources.flatMap((s,si) => s.imageUrls.map((url,n)=>({s,url,n,si}))).filter(x=>!knownUrls.has(x.url)&&!excludedUrls.has(x.url));
+const failures = limitedSources.size?(await readJSON('data/failures.json',[])).filter(x=>!limitedSources.has(x.sourceUrl)):[];
+const rejected = limitedSources.size?(await readJSON('data/quality-rejections.json',[])).filter(x=>!limitedSources.has(x.sourceUrl)):[];
+let count=0, identicalFiles=0, previouslyExcluded=0;
 console.log(`Downloading ${all.length} candidates; ${photos.length} existing photos`);
 await pool(all, 5, async ({s,url,n})=> {
   try {
@@ -97,9 +101,10 @@ await pool(all, 5, async ({s,url,n})=> {
     const info = await sharp(b).metadata();
     if (!info.width || Math.min(info.width,info.height)<160 || b.length>35*1024*1024) throw new Error('image dimensions or file size outside archive limits');
     const digest=hash(b);
-    if(excludedIds.has(digest.slice(0,20)))return;
-    if(knownHashes.has(digest)) { const p=knownHashes.get(digest); p.alternateUrls=[...new Set([...(p.alternateUrls||[]),url])]; p.sourceUrls=[...new Set([...(p.sourceUrls||[p.sourceUrl]),s.url])]; return; }
-    const materialYear=s.originalReleaseYear||(s.date?Number(s.date.slice(0,4)):null);
+    if(excludedIds.has(digest.slice(0,20))){previouslyExcluded++;return;}
+    if(knownHashes.has(digest)) { identicalFiles++; const p=knownHashes.get(digest); p.alternateUrls=[...new Set([...(p.alternateUrls||[]),url])]; p.sourceUrls=[...new Set([...(p.sourceUrls||[p.sourceUrl]),s.url])]; return; }
+    const publication=s.date||s.publicationMonth;
+    const materialYear=s.originalReleaseYear||(publication?Number(publication.slice(0,4)):null);
     const early=materialYear&&materialYear<=2016;
     const minLong=early?900:1600,minShort=early?450:720;
     if(Math.max(info.width,info.height)<minLong||Math.min(info.width,info.height)<minShort){rejected.push({sourceUrl:s.url,imageUrl:actualUrl,width:info.width,height:info.height,reason:`below quality gate ${minLong}px long edge / ${minShort}px short edge`});return;}
@@ -110,8 +115,8 @@ await pool(all, 5, async ({s,url,n})=> {
     const thumb=`assets/thumbs/${id}.webp`;
     await fs.writeFile(original,b);
     await sharp(b).rotate().resize({width:480,height:640,fit:'inside',withoutEnlargement:true}).webp({quality:76}).toFile(thumb);
-    if(knownHashes.has(digest)) { const p=knownHashes.get(digest); p.alternateUrls=[...new Set([...(p.alternateUrls||[]),url])]; p.sourceUrls=[...new Set([...(p.sourceUrls||[p.sourceUrl]),s.url])]; return; }
-    const p={id,albumId:hash(s.url).slice(0,16),title:s.title,date:s.date||null,year:s.date?Number(s.date.slice(0,4)):null,dateType:'published',category:s.category,sourceName:s.sourceName,sourceKind:s.sourceKind,sourceUrl:s.url,sourceUrls:[s.url],originalUrl:actualUrl,alternateUrls:[url],original,thumbnail:thumb,width:info.width,height:info.height,bytes:b.length,sha256:digest,watermark:'unknown',watermarkNote:'尚未逐张人工核验；不去除原有署名或水印',verifiedAt:dateNow,notes:s.notes||'',position:n+1};
+    if(knownHashes.has(digest)) { identicalFiles++; const p=knownHashes.get(digest); p.alternateUrls=[...new Set([...(p.alternateUrls||[]),url])]; p.sourceUrls=[...new Set([...(p.sourceUrls||[p.sourceUrl]),s.url])]; return; }
+    const p={id,albumId:hash(s.url).slice(0,16),title:s.title,date:s.date||null,year:s.date?Number(s.date.slice(0,4)):null,dateType:'published',category:s.category,sourceName:s.sourceName,sourceKind:s.sourceKind,sourceUrl:s.url,sourceUrls:[s.url],originalUrl:actualUrl,alternateUrls:[url],original,originalLocal:original,thumbnail:thumb,width:info.width,height:info.height,bytes:b.length,sha256:digest,watermark:'unknown',watermarkNote:'尚未逐张人工核验；不去除原有署名或水印',verifiedAt:dateNow,notes:s.notes||'',position:n+1};
     knownHashes.set(digest,p); photos.push(p);
     if(++count%25===0) { console.log(`Saved ${photos.length} unique photos`); await fs.writeFile('.cache/collected-photos.json',JSON.stringify(photos,null,2)); }
   } catch(e) { failures.push({sourceUrl:s.url,imageUrl:url,error:e.message}); }
@@ -120,4 +125,4 @@ photos.sort((a,b)=>(b.date||'').localeCompare(a.date||'')||a.albumId.localeCompa
 await fs.writeFile('.cache/collected-photos.json',JSON.stringify(photos,null,2));
 await fs.writeFile('data/failures.json',JSON.stringify(failures,null,2));
 await fs.writeFile('data/quality-rejections.json',JSON.stringify(rejected,null,2));
-console.log(JSON.stringify({candidates:photos.length,newFiles:count,failures:failures.length,qualityRejected:rejected.length,output:'.cache/collected-photos.json',next:'Visually review every new candidate, record approved IDs and hashes in data/face-review.json, then run scripts/curate.mjs. Public gallery has not been changed.'}));
+console.log(JSON.stringify({candidates:photos.length,newFiles:count,identicalFiles,previouslyExcluded,failures:failures.length,qualityRejected:rejected.length,output:'.cache/collected-photos.json',next:'Visually review every new candidate, record approved IDs and hashes in data/face-review.json, then run scripts/curate.mjs. Public gallery has not been changed.'}));

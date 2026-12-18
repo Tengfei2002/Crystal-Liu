@@ -1,8 +1,8 @@
 {
   "criteria": "核对来源与画面，须包含可辨认的本人面部；正常侧脸和清晰全身照可收录；不收纯背影、遮脸、纯物件、其他人物单人照、动画、明显模糊图或无法辨认面部的远景。新候选必须逐张目视审核，不能凭文章标题批准整组。",
-  "reviewedAt": "2026-11-18",
-  "reviewedCandidates": 1035,
-  "removedThisReview": 83,
+  "reviewedAt": "2026-12-18",
+  "reviewedCandidates": 56,
+  "removedThisReview": 14,
   "approved": [
     {
       "id": "9e8b2fa004f181ab4d0d",
@@ -4763,6 +4763,201 @@
       "id": "984ee61e0c3ca1fed3dd",
       "sha256": "984ee61e0c3ca1fed3ddc2a1bb63416a412f5d93f95b70517f041cbcda4c9ca2",
       "reviewedAt": "2026-11-18"
+    },
+    {
+      "id": "e46fe306afe3c58ae5e3",
+      "sha256": "e46fe306afe3c58ae5e3a59a02b19117a71d79139f96da66d9cf3643c7f5b5ad",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "7ee03e856f443492b475",
+      "sha256": "7ee03e856f443492b475bcdf43b2a01ad64cfe6158a6f8853532ac75e492fa42",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "5da2404fa47af7ce19bd",
+      "sha256": "5da2404fa47af7ce19bd7ef00b8f145dcab24f4b657fea622af0de828958049b",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "8fd90685ed2395a9456c",
+      "sha256": "8fd90685ed2395a9456c7d84a6e131baf9731772b84eb795a597549421ba6aae",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "b0dde99053eadd7c8e08",
+      "sha256": "b0dde99053eadd7c8e08152b1f8cece404084b91e58fb9d87a79fc95b5dd86c2",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "6d742ac700634a109c68",
+      "sha256": "6d742ac700634a109c6824827283912e096e0972743e657c707e3c5f2feceb1b",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "9c45288051f71254b750",
+      "sha256": "9c45288051f71254b750f65074b92b16fec55ad5c6ddab096f8f94636ee805d3",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "3e0b70a650f6c6c26286",
+      "sha256": "3e0b70a650f6c6c262869ef972a691bde4b06fb6fd21747a6222b713173e0a1d",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "3118452e192b6807167b",
+      "sha256": "3118452e192b6807167bc3dce34cf102eeaef32298a514cb5f2233e0a5fdb146",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "7532040329528c39e9a2",
+      "sha256": "7532040329528c39e9a249e7b581a04305924f86ddffe17255ce4b1fd0d478d4",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "643f7e1d623d74c8f7a1",
+      "sha256": "643f7e1d623d74c8f7a154a636d2f289502ae14bb26f5c9e164ffdfb7ae2bc8c",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "432ccc55fd7f1326374d",
+      "sha256": "432ccc55fd7f1326374d98b0443e41827e920f956a6bb7a5ee0eb8d4c1047080",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "f88ad592fe5430d7a599",
+      "sha256": "f88ad592fe5430d7a599df00df6a53e50fb3a2c3d9470f427366da9a7bfd0442",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "fc673f47f9ca35280e43",
+      "sha256": "fc673f47f9ca35280e43bea4457940d9a8f8ac2578066346d0b4c56fc09d6246",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "fd9cc7513bd1fc87c1aa",
+      "sha256": "fd9cc7513bd1fc87c1aa1870418e21a887e94011e181f12113401cdb0032115d",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "c60df64191415e739b8d",
+      "sha256": "c60df64191415e739b8dbee81ef04e3dff60f7e887fbc2354ad40be46cb0fcbd",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "3a8731d140e1a0448529",
+      "sha256": "3a8731d140e1a04485299367ea2e99978fb23195bd42677a720e5eea3b84432d",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "aecd38147739954d3341",
+      "sha256": "aecd38147739954d334120ad0bc3331cec2a3d382c88e7939590e12ad35b2045",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "9cd93b278a6d646d54c0",
+      "sha256": "9cd93b278a6d646d54c018dbeaee825eae8466a06a99f7ed95ca013ac037a72c",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "4934b87a3af398a5923a",
+      "sha256": "4934b87a3af398a5923a63a69efd685909cbf793628106facf2195404a043e81",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "f9f0582b98b9848a4df0",
+      "sha256": "f9f0582b98b9848a4df0bf6146273c143bf829a4349f67a9d044008aaf2cb5b4",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "1ac82f3025af0ce90411",
+      "sha256": "1ac82f3025af0ce90411091bd48c641663125e4ae6ce1aa3db6b21f73341a704",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "a404ba04f2a578f6a486",
+      "sha256": "a404ba04f2a578f6a4866c5da869a492de7724bf53adc5c1e21b49a89ae6c9c2",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "bcc701429449b2a78a68",
+      "sha256": "bcc701429449b2a78a680fc2317b33162b9f8abe1fd59ce4c960369efb8af583",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "ae818d4094bf80e004d0",
+      "sha256": "ae818d4094bf80e004d0cff72947ead0af8eb76064145ddbc16e7570768f23aa",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "08424f1ed402dc7e661b",
+      "sha256": "08424f1ed402dc7e661b5f5e13957e7933c12ab0971f72740ed3ab08a92972ae",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "8401f2bb6ad91725e1c3",
+      "sha256": "8401f2bb6ad91725e1c34696e0ac978f8e87e71010d367645befb24fe0ba6b29",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "1d792155b19ac40a6606",
+      "sha256": "1d792155b19ac40a660665c286966153eab9bb133bc4433e1d0e62f2c4289216",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "86a1759712bf5f108e58",
+      "sha256": "86a1759712bf5f108e5817bfef2aa0104ffb5e0464cb29e8bff56a5eddcec4d4",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "28bd497b0e4449f1d04f",
+      "sha256": "28bd497b0e4449f1d04f8e26a9ff9536f5e6762c94cd4c2a4532e15c01388ca2",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "3f58891e2232124fc7fe",
+      "sha256": "3f58891e2232124fc7feb56cdc60e8cad79e17eff14c656c10e21136838691c6",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "63ca3e99aa05c312872b",
+      "sha256": "63ca3e99aa05c312872baf7e3b38a48b98c65fafc7837f92622f66ebc95d2ca9",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "67e36ce80b5daff2068f",
+      "sha256": "67e36ce80b5daff2068f1c519480aadc5474acb6b3b76b80fc879337c7f7f28f",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "cb3c553f28a40ebab28a",
+      "sha256": "cb3c553f28a40ebab28a7b53b7f6b0a4f7a6cddfda8e489b7ab53b1a63e4dbf5",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "4a76d02b833e706dccbd",
+      "sha256": "4a76d02b833e706dccbdbd1191e9f4c667b612adfdce1575c07569081fa5ec14",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "467eccfb18e2b52ad859",
+      "sha256": "467eccfb18e2b52ad859b6c85f9365f3c15ba9b08bc99666ab21071ece04595b",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "e87bd56fe0f3700552b7",
+      "sha256": "e87bd56fe0f3700552b7d17d754a8cfb20053601bf6f7b04014d55f497f5c4e3",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "932b572f26724132a2a0",
+      "sha256": "932b572f26724132a2a066fcde246d6076dcfbf9cc02e545f9fd1e2a014771b8",
+      "reviewedAt": "2026-12-18"
+    },
+    {
+      "id": "ba6fcf45daf1bb5c7ee4",
+      "sha256": "ba6fcf45daf1bb5c7ee4e0f8f04eddd8e9ac1abb27ea1219e7645724be2a83c3",
+      "reviewedAt": "2026-12-18"
     }
   ],
   "coverPhotoId": "a8facf8d5e107a6cef5d"
